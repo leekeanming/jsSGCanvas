@@ -1,0 +1,80 @@
+/* Basic reset and body styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f0f0f0;
+}
+
+/* Toolbar styling */
+.toolbar {
+  margin-bottom: 10px;
+}
+
+.toolbar button {
+  margin-right: 5px;
+  padding: 5px 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.toolbar button:focus {
+  outline: none;
+}
+
+#Pop {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #333;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 1000;
+}
+#Pop.show {
+  opacity: 1;
+}
+
+.layout {
+  display: flex;
+  flex-direction: row;  /* Place canvas and musicSelector side by side */
+  align-items: flex-start;
+  gap: 20px;
+}
+
+
+/* Canvas styling */
+#drawCanvas {
+  border: 2px solid #333;    /* A dark border around the canvas */
+  background: #fff;         /* White background for the canvas */
+  cursor: crosshair;        /* Cursor looks like a cross when over the canvas */
+}
+
+.musicSelector img {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  width: 200px;
+  height: 60px;
+  margin-bottom: 5px;
+  object-fit: cover;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.musicSelector img:hover {
+  opacity: 0.9;
+}
+
+.musicSelector img:active {
+  opacity: 0.5;
+}
+
+.musicSelector img.selected {
+  outline: 3px solid #00aaff;
+  outline-offset: 2px;
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SoundGarden Canvas App</title>
+    <!-- Link to the external CSS file -->
+    <link rel="stylesheet" href="SG.css" />
+  </head>
+
+  <body>
+    <!-- Pop Info for Button Event -->
+    <div id="Pop" class="hidden"></div>
+
+    <!-- Toolbar with action buttons -->
+    <div class="toolbar">
+      <!-- Each button has an ID so we can access it in JavaScript -->
+      <button id="clearBtn">Clear</button>
+      <button id="recordBtn">Start Recording</button>
+      <button id="playBtn">Play</button>
+      <button id="saveBtn">Save</button>
+      <button id="loadBtn">Load</button>
+      <!-- Hidden file input for loading JSON (triggered via the Load button) -->
+      <input type="file" id="fileInput" accept="application/json" style="display:none" />
+    </div>
+
+    <!-- Canvas element where we'll draw -->
+    <div class="layout">
+      <canvas id="drawCanvas" width="600" height="400">
+        Your browser does not support the HTML5 Canvas tag.
+      </canvas>
+
+      <div class="side-panel">
+        <div class="musicSelector">
+          <img src="Image/AstreaRecord.jpg" data-src="MP3/astreaRecord.mp3" alt="music1"/>
+        </div>
+
+        <div class="musicSelector">
+          <img src="Image/FireworksFestival.jpg" data-src="MP3/fireworksFestival.mp3" alt="music2"/>
+        </div>
+
+        <div class="musicSelector">
+          <img src="Image/Sparkle.jpg" data-src="MP3/kiminonawaSparkle.mp3" alt="music3"/>
+        </div>
+
+        <div class="musicSelector">
+          <img src="Image/Komorebi.jpg" data-src="MP3/Komorebi.mp3" alt="music4"/>
+        </div>
+
+        <div class="musicSelector">
+          <img src="Image/MoonInOneCups.jpg" data-src="MP3/moonInOneCups.mp3" alt="music5"/>
+        </div>
+
+        <div class="musicSelector">
+          <img src="Image/PreludeToMoonlight.jpg" data-src="MP3/preludeToMoonlight.mp3" alt="music6"/>
+        </div>
+      </div>
+    </div>
+
+    <!-- Include the JavaScript at end of body for better loading performance -->
+    <script src="SG.js"></script>
+  </body>
+</html>
